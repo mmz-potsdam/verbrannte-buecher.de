@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b7c199621d515827188cf270fe34e2c5",
+    "content-hash": "a4a2d5965c6cdd376d8d7f60eb82b568",
     "packages": [
         {
             "name": "armin/scssphp-bundle",
@@ -14093,7 +14093,6 @@
     "stability-flags": {
         "armin/scssphp-bundle": 20,
         "dikastes/zotero-api": 20,
-        "eko/feedbundle": 20,
         "gmo/iso-639": 20,
         "igdj/tei-edition-bundle": 20,
         "jms/translation-bundle": 20,
