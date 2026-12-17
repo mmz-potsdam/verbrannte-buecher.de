@@ -93,7 +93,7 @@
         "ext-ctype": "*",
         "ext-iconv": "*",
         "ext-intl": "*",
-        "armin/scssphp-bundle": "dev-master",
+        "armin/scssphp-bundle": "dev-scssphp-2",
         "dikastes/zotero-api": "dev-main#df24826a60f3a4aba413b66bdd5bdf504fa232eb",
         "eko/feedbundle": "dev-symfony-8",
         "gedmo/doctrine-extensions": "^3.22",
